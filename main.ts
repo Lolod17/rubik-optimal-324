@@ -1,0 +1,1 @@
+a=require('fs'),a.readFileSync('/bot/a','hex').split('f').map((h,i)=>{f=4;s='';for(c of h)v='0x'+c,f=(f+1+v/3|0)%6,s+='URFDLB'[f]+" 2'"[v%3]+' ';h&&(a.mkdirSync(d='/output/i0'+(i>9?'':0)+i),a.writeFileSync(d+'/solution.txt',s))})
